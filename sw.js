@@ -54,7 +54,7 @@ self.addEventListener('activate', event => {
         Promise.all(
           keys
             .filter(k =>
-              k.startsWith('mystic-oracle-') &&
+              k.startsWith('mystic-oracle-v12-test-') &&
               k !== CACHE_NAME
             )
             .map(k => caches.delete(k))
