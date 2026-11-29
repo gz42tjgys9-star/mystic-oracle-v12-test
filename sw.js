@@ -84,7 +84,9 @@ self.addEventListener('fetch', event => {
           }
           return response;
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(() => caches.match('./index.html', {
+  cacheName: CACHE_NAME
+}))
     );
     return;
   }
@@ -99,6 +101,8 @@ self.addEventListener('fetch', event => {
         }
         return response;
       })
-      .catch(() => caches.match(request))
+      .catch(() => caches.match(request, {
+  cacheName: CACHE_NAME
+}))
   );
 });
