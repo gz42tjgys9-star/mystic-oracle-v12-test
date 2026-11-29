@@ -787,9 +787,9 @@ let topic='general';const $=id=>document.getElementById(id);
 document.querySelectorAll('[data-topic]').forEach(button=>button.addEventListener('click',()=>{topic=button.dataset.topic;document.querySelectorAll('[data-topic]').forEach(b=>{let active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});}));
 let busy=false;
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-const STORAGE_KEY='mystic_oracle_history_v05';
+const STORAGE_KEY='mystic_oracle_v12_test_history';
 const MAX_HISTORY=100;
-const ORACLE_HISTORY_KEY='mystic_oracle_oracle_history_v09';
+const ORACLE_HISTORY_KEY='mystic_oracle_v12_test_oracle_history';
 const MAX_ORACLE_HISTORY=100;
 let oracleHistoryEntries=[];
 let historyEntries=[];let storageAvailable=true;
@@ -1091,7 +1091,7 @@ if(!isOracle){
 });
 
 /* Ver.0.8 daily fortune: one draw per local calendar day */
-const DAILY_KEY='mystic_oracle_daily_v07';
+const DAILY_KEY='mystic_oracle_v12_test_daily';
 let dailyEntry=null;
 let dailyStorageOK=true;
 function localDay(){
