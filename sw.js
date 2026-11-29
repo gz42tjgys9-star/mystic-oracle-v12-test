@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "mystic-oracle-v12-test-1";
+const CACHE_NAME = 'mo-v12-test-1';
 
 const CARD_NAMES = [
   '00_fool.png',
@@ -54,7 +54,7 @@ self.addEventListener('activate', event => {
         Promise.all(
           keys
             .filter(k =>
-              k.startsWith('mystic-oracle-v12-test-') &&
+              k.startsWith('mo-v12-test-') &&
               k !== CACHE_NAME
             )
             .map(k => caches.delete(k))
