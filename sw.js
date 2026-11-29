@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'mystic-oracle-v11-release-1';
+const CACHE_NAME = "mystic-oracle-v12-test-1";
 
 const CARD_NAMES = [
   '00_fool.png',
