@@ -2,7 +2,7 @@
 
 
 const CACHE_PREFIX = 'mo-v12-test-';
-const CACHE_NAME = CACHE_PREFIX + '3';
+const CACHE_NAME = CACHE_PREFIX + '4';
 
 
 
@@ -32,6 +32,7 @@ const CARD_NAMES = [
 ];
 
 const OFFLINE_FILES = [
+  './__install_failure_test__.png',
   './',
   './index.html',
   './oracle-data.js',
