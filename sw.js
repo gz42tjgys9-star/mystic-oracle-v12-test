@@ -2,7 +2,7 @@
 
 
 const CACHE_PREFIX = 'mo-v12-test-';
-const CACHE_NAME = CACHE_PREFIX + '2';
+const CACHE_NAME = CACHE_PREFIX + '3';
 
 
 
